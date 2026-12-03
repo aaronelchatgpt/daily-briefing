@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1f38">
+<title>全球资讯 · 2026年12月4日 星期五</title>
+<meta name="description" content="全球资讯：要闻、行情、科技与加密市场速览。2026年12月4日 星期五">
+<meta property="og:title" content="全球资讯 · 2026年12月4日 星期五">
+<meta property="og:description" content="要闻 · 行情 · 科技 · 加密">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f3f5f8; --card:#ffffff; --ink:#0f1b2d; --ink-2:#3d4a5c; --muted:#8794a6;
+  --line:#e5e9f0; --line-2:#eef1f6;
+  --navy:#0a1f38; --navy-2:#123a63; --blue:#0b6bcb; --gold:#b08d3f;
+  --up:#cf3b34; --down:#1c8a5a; --flat:#9aa4b2;
+  --radius:18px;
+  --shadow:0 1px 2px rgba(15,27,45,.04), 0 10px 30px rgba(15,27,45,.06);
+  --shadow-lg:0 2px 6px rgba(15,27,45,.06), 0 22px 60px rgba(15,27,45,.10);
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+  --serif:Georgia,"Times New Roman","Songti SC",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0b0f15; --card:#141a22; --ink:#eaeef5; --ink-2:#b8c1cd; --muted:#7f8a99;
+    --line:#212a35; --line-2:#1a222c;
+    --navy:#0a1f38; --navy-2:#0f2a45; --blue:#5aa2ff; --gold:#d0a94f;
+    --up:#ff6f66; --down:#3fbf87; --flat:#7d8794;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 34px rgba(0,0,0,.35);
+    --shadow-lg:0 2px 6px rgba(0,0,0,.45), 0 24px 64px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15.5px;line-height:1.75;-webkit-font-smoothing:antialiased;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.wrap{max-width:780px;margin:0 auto;padding:0 18px}
+
+/* 顶部阅读进度 */
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--blue));z-index:60;transition:width .08s linear}
+
+/* 报头 */
+.masthead{position:relative;overflow:hidden;color:#fff;padding:calc(46px + env(safe-area-inset-top)) 0 38px;
+  background:
+    radial-gradient(1100px 420px at 88% -12%, rgba(11,107,203,.55), transparent 62%),
+    radial-gradient(700px 320px at 4% 130%, rgba(176,141,63,.22), transparent 64%),
+    linear-gradient(135deg,#081a30 0%,#0d2845 56%,#123a63 100%);
+  border-bottom:1px solid rgba(255,255,255,.07);
+}
+.masthead::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.9),transparent 78%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.9),transparent 78%);
+}
+.masthead::after{content:"12.04";position:absolute;right:-4px;bottom:-30px;font-family:var(--sans);font-weight:800;font-size:112px;line-height:1;letter-spacing:-5px;color:rgba(255,255,255,.05);pointer-events:none}
+.masthead .wrap{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px}
+.brandmark{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.brandmark h1{margin:0;font-size:34px;line-height:1.15;font-weight:800;letter-spacing:3px}
+.brand-en{font-size:10px;letter-spacing:3.4px;color:rgba(255,255,255,.58);text-transform:uppercase;font-weight:700;padding-bottom:4px}
+.mastmeta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13.5px}
+.dateline{font-weight:700;letter-spacing:.6px}
+.masthead .dot{width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,.4)}
+.stamp{color:rgba(255,255,255,.62);font-size:12.5px;letter-spacing:.4px}
+.tagline{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin-top:4px;padding:4px 12px;border-radius:999px;font-size:12px;letter-spacing:.6px;background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+
+/* 吸顶目录 */
+.toc{position:sticky;top:0;z-index:50;background:rgba(243,245,248,.82);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+@media (prefers-color-scheme: dark){.toc{background:rgba(11,15,21,.82)}}
+.toc .wrap{display:flex;gap:8px;overflow-x:auto;padding:11px 18px;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc a{flex:none;text-decoration:none;color:var(--ink-2);font-size:12.5px;font-weight:600;letter-spacing:.3px;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);white-space:nowrap;transition:all .2s}
+.toc a:hover{color:var(--blue);border-color:var(--blue)}
+.toc a.on{color:#fff;background:var(--navy);border-color:var(--navy);box-shadow:var(--shadow)}
+.toc-refresh{flex:none;margin-left:auto;width:32px;height:32px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-2);font-size:15px;line-height:1;display:grid;place-items:center;cursor:pointer;transition:all .18s}
+.toc-refresh:hover{color:var(--blue);border-color:var(--blue);transform:rotate(90deg)}
+
+/* 下拉刷新 */
+.ptr{position:fixed;top:0;left:0;right:0;height:0;overflow:hidden;z-index:70;pointer-events:none;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(180deg,rgba(243,245,248,.98),rgba(243,245,248,0));opacity:0;transition:opacity .15s}
+@media (prefers-color-scheme: dark){.ptr{background:linear-gradient(180deg,rgba(11,15,21,.98),rgba(11,15,21,0))}}
+.ptr-in{display:flex;align-items:center;gap:8px;padding:10px 0;font-size:12px;color:var(--muted);letter-spacing:.5px;transform:translateY(-120%);transition:transform .18s}
+.ptr-spin{width:15px;height:15px;border:2px solid var(--line);border-top-color:var(--blue);border-radius:50%}
+.ptr.loading .ptr-spin{animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* 速览 */
+.hero{display:flex;gap:10px;overflow-x:auto;margin-top:20px;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hero::-webkit-scrollbar{display:none}
+.hero>div{flex:0 0 auto;min-width:132px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 15px;box-shadow:var(--shadow-sm)}
+.hero .k{display:block;font-size:10.5px;color:var(--muted);font-weight:700;letter-spacing:.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero .k i{font-style:normal;font-weight:500;font-size:9.5px;letter-spacing:.2px}
+.hero .v{display:block;margin-top:5px;font-family:var(--sans);font-weight:800;font-size:20px;line-height:1.3;letter-spacing:.2px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero .v em{display:block;font:600 12px/1.4 var(--sans);font-style:normal;margin-top:2px;white-space:nowrap}
+.hero .v em.up{color:var(--up)} .hero .v em.down{color:var(--down)} .hero .v em.flat{color:var(--flat)}
+
+/* 语音播报 */
+.media{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;animation:rise .55s cubic-bezier(.2,.7,.3,1) both}
+.media-head{display:flex;align-items:baseline;gap:10px;font-size:14px;font-weight:800;letter-spacing:.5px}
+.media-head .lab{display:inline-flex;align-items:center;gap:7px}
+.media-head span{margin-left:auto;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:.3px}
+.media audio{width:100%;height:46px;margin-top:13px;display:block;border-radius:10px}
+.media-actions{display:flex;gap:10px;margin-top:13px;flex-wrap:wrap}
+.btn{flex:1;min-width:132px;display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;font-size:13.5px;font-weight:700;padding:11px 14px;border-radius:11px;background:var(--navy);color:#fff;transition:filter .18s,transform .18s}
+.btn:hover{filter:brightness(1.12)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink-2);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue)}
+
+/* 区块头 */
+section{scroll-margin-top:70px}
+.sec-head{position:relative;display:flex;align-items:center;gap:11px;margin:38px 0 16px;padding-bottom:11px;border-bottom:1px solid var(--line)}
+.sec-head::after{content:"";position:absolute;left:0;bottom:-1px;width:58px;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}
+.ghost{position:absolute;right:-6px;top:-26px;font-family:var(--sans);font-weight:800;font-size:64px;line-height:1;letter-spacing:-3px;color:rgba(15,27,45,.045);pointer-events:none;user-select:none}
+@media (prefers-color-scheme: dark){.ghost{color:rgba(255,255,255,.045)}}
+.sec-no{flex:none;width:27px;height:27px;border-radius:9px;background:var(--navy);color:#fff;font-size:11.5px;font-weight:800;display:grid;place-items:center;letter-spacing:.5px;box-shadow:0 4px 12px rgba(10,31,56,.22)}
+.sec-head h2{margin:0;font-size:18.5px;font-weight:800;letter-spacing:.8px}
+.sec-meta{display:block;margin-top:3px;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sec-count{margin-left:auto;font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:.5px}
+
+/* 卡片 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;animation:rise .55s cubic-bezier(.2,.7,.3,1) both}
+.data-card{padding:18px 20px}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.card{animation:none}}
+
+/* 新闻 */
+.news{list-style:none;margin:0;padding:0;counter-reset:n}
+.news li{counter-increment:n;position:relative;padding:22px 20px 22px 52px;border-bottom:1px solid var(--line);transition:background .2s}
+.news li:last-child{border-bottom:0;padding-bottom:6px}
+.news li:hover{background:rgba(11,107,203,.025)}
+.news li::before{content:counter(n,decimal-leading-zero);position:absolute;left:20px;top:21px;font-family:var(--sans);font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.5px}
+.cat{display:inline-block;margin-right:8px;padding:2px 9px;border-radius:6px;font-size:11.5px;font-weight:800;letter-spacing:.4px;vertical-align:1px;white-space:nowrap}
+.cat-green{color:#1c8a5a;background:rgba(28,138,90,.11)}
+.cat-blue{color:#0b6bcb;background:rgba(11,107,203,.11)}
+.cat-purple{color:#7c4dff;background:rgba(124,77,255,.12)}
+.cat-orange{color:#e8712a;background:rgba(232,113,42,.12)}
+.cat-teal{color:#0e8f8f;background:rgba(14,143,143,.12)}
+.cat-red{color:#cf3b34;background:rgba(207,59,52,.11)}
+.cat-default{color:var(--ink-2);background:var(--line-2)}
+@media (prefers-color-scheme: dark){
+  .cat-green{background:rgba(63,191,135,.16)}
+  .cat-blue{background:rgba(90,162,255,.16)}
+  .cat-purple{background:rgba(160,120,255,.18)}
+  .cat-orange{background:rgba(255,150,90,.16)}
+  .cat-teal{background:rgba(60,200,200,.16)}
+  .cat-red{background:rgba(255,111,102,.16)}
+}
+.news h3{margin:0 0 2px;font-size:15.8px;font-weight:800;line-height:1.5;letter-spacing:.2px}
+.news p{margin:0;font-size:14px;color:var(--ink-2);line-height:1.66}
+.src{display:inline-block;margin-left:8px;font-size:11px;font-weight:400;color:var(--muted);letter-spacing:.2px;vertical-align:baseline}
+
+/* 行情 */
+.mkt-group+.mkt-group{margin-top:16px}
+.mkt-title{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:12px;font-weight:800;color:var(--muted);letter-spacing:1.4px;text-transform:uppercase;padding-bottom:7px;border-bottom:1px solid var(--line-2);margin-bottom:2px}
+.mkt-title span{font-size:11px;font-weight:600;letter-spacing:.3px;text-transform:none}
+.mkt-row{display:flex;align-items:center;gap:10px;padding:9.5px 2px;border-bottom:1px dashed var(--line-2)}
+.mkt-row:last-child{border-bottom:0}
+.mkt-name{flex:1;font-size:14px;font-weight:600;color:var(--ink);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mkt-spark{flex:0 0 64px;height:22px;display:block}
+.mkt-spark .spark{width:100%;height:22px;margin:0}
+.mkt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:760px){.mkt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mkt-card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line-2);border-radius:14px;padding:12px 13px;background:linear-gradient(180deg,rgba(11,107,203,.03),rgba(11,107,203,0))}
+.mc-top{display:flex;align-items:baseline;gap:6px}
+.mc-name{flex:1;font-size:13px;font-weight:700;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc-chg{font-size:12px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mc-chg.up{color:var(--up)} .mc-chg.down{color:var(--down)}
+.mc-spark{height:74px;margin:8px 0 6px}
+.mc-spark .spark{width:100%;height:74px;margin:0}
+.mc-empty{display:grid;place-items:center;font-size:10.5px;color:var(--muted);border:1px dashed var(--line);border-radius:8px}
+.mc-value{font-size:18px;font-weight:800;letter-spacing:.3px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mkt-val{font-size:16px;font-weight:800;letter-spacing:.2px;font-family:var(--sans);font-variant-numeric:tabular-nums}
+.chg{flex:none;min-width:82px;text-align:right;font-size:13px;font-weight:800;padding:3px 10px;border-radius:8px;font-variant-numeric:tabular-nums;letter-spacing:.2px}
+.chg.up{color:var(--up);background:rgba(207,59,52,.08)}
+.chg.down{color:var(--down);background:rgba(28,138,90,.09)}
+.chg.flat{color:var(--flat);background:rgba(154,164,178,.10)}
+@media (prefers-color-scheme: dark){.chg.up{background:rgba(255,111,102,.12)}.chg.down{background:rgba(63,191,135,.12)}}
+.chg-inline{font-size:12.5px;font-weight:800;letter-spacing:.2px}
+.chg-inline.up{color:var(--up)} .chg-inline.down{color:var(--down)} .chg-inline.flat{color:var(--flat)}
+
+/* 点评 */
+.note{margin-top:14px;padding:13px 16px;border-radius:12px;font-size:13.5px;line-height:1.75;background:linear-gradient(180deg,#fffdf6,#fff9ea);border:1px solid #f0e3c2;border-left:3px solid var(--gold);color:var(--ink-2)}
+@media (prefers-color-scheme: dark){.note{background:linear-gradient(180deg,#221d12,#1c1810);border-color:#3b3320;border-left-color:var(--gold)}}
+.note b{color:var(--ink);margin-right:6px;letter-spacing:.5px}
+.src-line{margin-top:12px;font-size:11.5px;color:var(--muted);line-height:1.7}
+
+/* 币卡 */
+.coin-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px}
+.coin{background:linear-gradient(180deg,rgba(11,107,203,.035),rgba(11,107,203,0));border:1px solid var(--line-2);border-radius:13px;padding:13px 15px;transition:transform .18s,box-shadow .18s,border-color .18s}
+.coin:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--line)}
+.coin-name{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.4px;margin-bottom:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.coin-spark{height:38px;margin:2px 0 5px}
+.coin-spark .spark{width:100%;height:38px;margin:0}
+.coin-price{font-size:16px;font-weight:800;color:var(--ink);letter-spacing:.2px;font-family:var(--sans);font-variant-numeric:tabular-nums}
+.coin .chg-inline{display:block;margin-top:4px}
+
+/* 走势图 */
+.tbl-block + .tbl-block{margin-top:18px;padding-top:18px;border-top:1px solid var(--line-2)}
+.chart-inline{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.chart-title{font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+.trend-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px}
+.trend{border:1px solid var(--line-2);border-radius:12px;padding:10px 12px;background:linear-gradient(180deg,rgba(11,107,203,.03),rgba(11,107,203,0))}
+.trend-top{display:flex;align-items:baseline;gap:6px}
+.t-name{font-size:11.5px;font-weight:700;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.t-chg{font-size:11px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.t-chg.up{color:var(--up)} .t-chg.down{color:var(--down)}
+.spark{display:block;width:100%;height:44px;margin:6px 0 4px;overflow:visible}
+.trend-bottom{display:flex;justify-content:space-between;gap:6px;font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.t-last{font-weight:800;color:var(--ink-2)}
+.t-range{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 页脚 */
+footer{margin-top:40px;padding:22px 0 10px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:2;text-align:center;letter-spacing:.2px}
+footer a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line)}
+footer .sep{margin:0 9px;opacity:.5}
+
+/* 回到顶部 */
+.top{position:fixed;right:18px;bottom:calc(20px + env(safe-area-inset-bottom));width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink-2);font-size:17px;display:grid;place-items:center;box-shadow:var(--shadow-lg);cursor:pointer;opacity:0;transform:translateY(8px);pointer-events:none;transition:all .25s;z-index:55}
+.top.on{opacity:1;transform:none;pointer-events:auto}
+
+@media (max-width:640px){
+  .hero>div{min-width:124px;padding:11px 13px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  body{font-size:15px}
+  .masthead{padding-top:calc(38px + env(safe-area-inset-top))}
+  .brandmark h1{font-size:27px;letter-spacing:2px}
+  .masthead::after{font-size:92px;bottom:-22px}
+  .news li{padding:20px 15px 20px 44px}
+  .news li::before{left:15px;top:19px}
+  .data-card{padding:15px 15px}
+  .coin-grid{grid-template-columns:repeat(2,1fr)}
+  .trend-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+  .mkt-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .mkt-card{padding:10px 11px}
+  .mc-spark{height:64px}
+  .mc-spark .spark{height:64px}
+  .mc-value{font-size:16px}
+  .trend{padding:9px 10px}
+  .coin-price{font-size:15px}
+  .sec-head h2{font-size:17px}
+  .ghost{font-size:56px;top:-20px}
+}
+@media print{
+  .toc,.top,.progress{display:none!important}
+  body{background:#fff}
+  .card{box-shadow:none;break-inside:avoid;animation:none}
+  .masthead{background:#0a1f38!important;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="pg"></div>
+<header class="masthead">
+  <div class="wrap">
+    <div class="brandmark"><h1>全球资讯</h1><span class="brand-en">Global Briefing</span></div>
+    <div class="mastmeta"><span class="dateline">2026年12月4日 星期五</span><span class="dot"></span><span class="stamp">更新 12-04 06:45</span></div>
+    <span class="tagline">要闻 · 行情 · 科技 · 加密</span>
+  </div>
+</header>
+<nav class="toc"><div class="wrap"><a href="#s1">全球要闻</a><a href="#s2">财经新闻</a><a href="#s3">社会热点</a><a href="#s4">全球股市与商品重点数据</a><a href="#s5">科技资讯</a><a href="#s6">加密货币行情</a><a href="#s7">加密资讯</a><button class="toc-refresh" id="rf" aria-label="刷新" title="刷新">⟳</button></div></nav>
+<div class="wrap">
+<div class="hero"><div><span class="k">上证指数</span><span class="v num">3664.02<em class="down">▼ 0.10%</em></span></div><div><span class="k">深证成指</span><span class="v num">11035.20<em class="down">▼ 0.25%</em></span></div><div><span class="k">恒生指数</span><span class="v num">22536.62<em class="down">▼ 0.56%</em></span></div><div><span class="k">纳斯达克</span><span class="v num">24773.02<em class="up">▲ 0.34%</em></span></div><div><span class="k">布伦特原油 <i>美元/桶</i></span><span class="v num">92.92<em class="down">▼ 2.53%</em></span></div><div><span class="k">比特币 BTC</span><span class="v num">$53,970.74<em class="down">▼ 8.95%</em></span></div></div>
+<div class="media">
+  <div class="media-head"><span class="lab">🎧 语音播报</span><span>晓晓 · 自动生成</span></div>
+  <audio controls preload="none" src="../audio/20261204.mp3"></audio>
+  <div class="media-actions">
+    <a class="btn" href="../pdf/20261204.pdf" download>📄 下载 PDF 版</a>
+  </div>
+</div>
+<section id="s1">
+  <div class="sec-head">
+    <span class="ghost">01</span>
+    <span class="sec-no">01</span>
+    <h2>全球要闻 · TOP5</h2>
+    <span class="sec-count">5 条</span>
+  </div>
+  <div class="card"><ol class="news"><li><h3>比特币暴跌至两年低点，AI与量子计算威胁引发安全恐慌<span class="src">新浪财经，12-04 05:46</span></h3><p>美国政府就数字安全发出紧急警告后，比特币跌至两年低位，投资者担忧AI进步削弱银行、电商等领域赖以保障安全的技术基础。</p></li><li><h3>特朗普签署里程碑式法案，推动能源项目审批提速<span class="src">新浪财经，12-04 06:34</span></h3><p>法案全面改革美国基础设施审批程序，标志多年来加快管道、输电线路和发电厂建设的努力取得成果。</p></li><li><h3>英伟达股价暴跌后向部分员工发放一次性股票奖励<span class="src">新浪财经，12-04 06:44</span></h3><p>知情人士称，此举旨在防止人才流失，奖励归属期仅两年，明显短于此类激励计划的通常期限。</p></li><li><h3>叙利亚海军司令及多名军官在沙特阿拉伯身亡<span class="src">新浪财经，12-04 04:43</span></h3><p>数周前叙沙达成军事合作协议，当时沙特与也门胡塞武装的冲突正不断升级，事件或加剧地区紧张。</p></li><li><h3>美股收盘涨跌不一，道指终结连续七日上涨<span class="src">新浪财经，12-04 05:05</span></h3><p>标普500基本持平，纳指涨0.34%，道指跌0.20%；市场试图淡化英伟达抛压与AI威胁网络安全的担忧。</p></li></ol></div>
+</section>
+<section id="s2">
+  <div class="sec-head">
+    <span class="ghost">02</span>
+    <span class="sec-no">02</span>
+    <h2>财经新闻</h2>
+    <span class="sec-count">5 条</span>
+  </div>
+  <div class="card"><ol class="news"><li><h3>美国国债逆转涨势收盘下跌（新浪财经，12-04 05:51）股市反弹提振风险偏好，避险情绪消退。</h3></li><li><h3>原油止步两连涨，年末获利了结盖过美伊冲突（新浪财经，12-04 05:15）交易员在交投清淡时减仓。</h3></li><li><h3>特斯拉董事长回避谈论与SpaceX潜在合并（新浪财经，12-04 06:07）Denholm证实领导评估该交易的特别委员会。</h3></li><li><h3>热门中概股多数下跌，金龙指数跌1.18%（新浪财经，12-04 05:24）阿里跌1.12%，台积电涨1.38%。</h3></li><li><h3>新云服务商Nscale推迟IPO至明年（新浪财经，12-04 03:14）AI数据中心融资压力加剧。</h3></li></ol></div>
+</section>
+<section id="s3">
+  <div class="sec-head">
+    <span class="ghost">03</span>
+    <span class="sec-no">03</span>
+    <h2>社会热点</h2>
+    <span class="sec-count">10 条</span>
+  </div>
+  <div class="card"><ol class="news"><li><h3>“五险一金”升级为“六险一金”<span class="src">百度热搜，热度 780.9万</span></h3><p>广东明确长护险扩面时间表，2027年初全省职工参保。</p></li><li><h3>成都：已全域取消“积分落户”<span class="src">百度热搜，热度 771.3万</span></h3><p>在放开县域落户基础上，今年全域取消积分落户并降低门槛。</p></li><li><h3>“中餐”申遗成功 都经历了什么<span class="src">百度热搜，热度 761.8万</span></h3><p>中餐制作知识与实践列入人类非遗代表作名录。</p></li><li><h3>全球最轻大口径机枪亮相中国航展<span class="src">百度热搜，热度 752.3万</span></h3><p>CS/LM23型12.7毫米重机枪，为人可拎动重机枪中精度最高。</p></li><li><h3>西部第一大省再迎新机场<span class="src">百度热搜，热度 733.1万</span></h3><p>乐山机场12月16日正式通航，结束34年等待。</p></li><li><h3>金正恩参观天津，随行人员一路记笔记<span class="src">百度热搜，热度 723.4万</span></h3><p>朝方考察城市规划与基建，称中国发展为学习典范。</p></li><li><h3>河南一地猪瘟致大量生猪死亡？不实<span class="src">百度热搜，热度 684.8万</span></h3><p>桐柏未发生相关动物疫情，造谣账号已被约谈。</p></li><li><h3>“短途蹭饭商务座”将成历史<span class="src">百度热搜，热度 636.7万</span></h3><p>高铁商务座起码里程拟调为100千米，12月28日施行。</p></li><li><h3>日右翼去中国使馆闹事 东京难辞其咎<span class="src">百度热搜，热度 589.2万</span></h3><p>媒体指日方未提供有效保护且放任排外骚扰。</p></li><li><h3>奈雪的茶创始人夫妇已申报缴纳个税<span class="src">百度热搜，热度 522.8万</span></h3><p>南山税务与奈雪均称“资不抵税”传言不实。</p></li></ol></div>
+</section>
+<section id="s4">
+  <div class="sec-head">
+    <span class="ghost">04</span>
+    <span class="sec-no">04</span>
+    <h2>全球股市与商品重点数据<span class="sec-meta">走势 近 15 个交易日</span></h2>
+    
+  </div>
+  <div class="card data-card"><div class="mkt-grid"><div class="mkt-card"><div class="mc-top"><span class="mc-name">上证指数</span><span class="mc-chg down">▼ 0.10%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gt3v99tj" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#cf3b34" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#cf3b34" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,18.6 L21.4,28.5 L42.9,34.2 L64.3,33.1 L85.7,36.3 L107.1,50.1 L128.6,48.4 L150.0,45.5 L171.4,68.0 L192.9,67.9 L214.3,27.3 L235.7,6.0 L257.1,12.7 L278.6,8.1 L300.0,9.3 L300,74 L0,74 Z" fill="url(#gt3v99tj)"/>
+<path d="M0.0,18.6 L21.4,28.5 L42.9,34.2 L64.3,33.1 L85.7,36.3 L107.1,50.1 L128.6,48.4 L150.0,45.5 L171.4,68.0 L192.9,67.9 L214.3,27.3 L235.7,6.0 L257.1,12.7 L278.6,8.1 L300.0,9.3" fill="none" stroke="#cf3b34" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="9.3" r="2.2" fill="#cf3b34"/>
+</svg></div><div class="mc-value num">3664.02</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">深证成指</span><span class="mc-chg down">▼ 0.25%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gjc43ayv" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#cf3b34" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#cf3b34" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,16.7 L21.4,32.8 L42.9,35.9 L64.3,34.7 L85.7,39.1 L107.1,58.0 L128.6,46.5 L150.0,48.3 L171.4,67.9 L192.9,68.0 L214.3,25.7 L235.7,6.0 L257.1,14.8 L278.6,11.3 L300.0,12.9 L300,74 L0,74 Z" fill="url(#gjc43ayv)"/>
+<path d="M0.0,16.7 L21.4,32.8 L42.9,35.9 L64.3,34.7 L85.7,39.1 L107.1,58.0 L128.6,46.5 L150.0,48.3 L171.4,67.9 L192.9,68.0 L214.3,25.7 L235.7,6.0 L257.1,14.8 L278.6,11.3 L300.0,12.9" fill="none" stroke="#cf3b34" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="12.9" r="2.2" fill="#cf3b34"/>
+</svg></div><div class="mc-value num">11035.20</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">创业板指</span><span class="mc-chg down">▼ 0.80%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g3presn2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#cf3b34" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#cf3b34" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,26.1 L21.4,44.4 L42.9,49.2 L64.3,45.9 L85.7,49.0 L107.1,63.1 L128.6,51.3 L150.0,51.5 L171.4,68.0 L192.9,66.9 L214.3,23.0 L235.7,6.0 L257.1,18.6 L278.6,16.0 L300.0,19.4 L300,74 L0,74 Z" fill="url(#g3presn2)"/>
+<path d="M0.0,26.1 L21.4,44.4 L42.9,49.2 L64.3,45.9 L85.7,49.0 L107.1,63.1 L128.6,51.3 L150.0,51.5 L171.4,68.0 L192.9,66.9 L214.3,23.0 L235.7,6.0 L257.1,18.6 L278.6,16.0 L300.0,19.4" fill="none" stroke="#cf3b34" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="19.4" r="2.2" fill="#cf3b34"/>
+</svg></div><div class="mc-value num">2464.51</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">恒生指数</span><span class="mc-chg down">▼ 0.56%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gyy7486g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,10.0 L21.4,6.0 L42.9,14.5 L64.3,21.9 L85.7,37.6 L107.1,52.6 L128.6,53.5 L150.0,59.2 L171.4,68.0 L192.9,59.0 L214.3,42.7 L235.7,35.5 L257.1,39.0 L278.6,43.8 L300.0,48.2 L300,74 L0,74 Z" fill="url(#gyy7486g)"/>
+<path d="M0.0,10.0 L21.4,6.0 L42.9,14.5 L64.3,21.9 L85.7,37.6 L107.1,52.6 L128.6,53.5 L150.0,59.2 L171.4,68.0 L192.9,59.0 L214.3,42.7 L235.7,35.5 L257.1,39.0 L278.6,43.8 L300.0,48.2" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="48.2" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">22536.62</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">道琼斯</span><span class="mc-chg down">▼ 0.20%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g9kw2o0n" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.7 L21.4,6.0 L42.9,16.9 L64.3,29.4 L85.7,37.7 L107.1,54.0 L128.6,68.0 L150.0,46.6 L171.4,40.4 L192.9,38.0 L214.3,29.2 L235.7,28.5 L257.1,26.8 L278.6,22.1 L300.0,23.6 L300,74 L0,74 Z" fill="url(#g9kw2o0n)"/>
+<path d="M0.0,6.7 L21.4,6.0 L42.9,16.9 L64.3,29.4 L85.7,37.7 L107.1,54.0 L128.6,68.0 L150.0,46.6 L171.4,40.4 L192.9,38.0 L214.3,29.2 L235.7,28.5 L257.1,26.8 L278.6,22.1 L300.0,23.6" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="23.6" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">51156.87</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">标普500</span><span class="mc-chg up">▲ 0.06%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g2rzevw0" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,8.8 L42.9,22.0 L64.3,28.9 L85.7,30.4 L107.1,43.9 L128.6,68.0 L150.0,38.3 L171.4,41.6 L192.9,43.2 L214.3,32.8 L235.7,28.5 L257.1,23.1 L278.6,23.4 L300.0,22.9 L300,74 L0,74 Z" fill="url(#g2rzevw0)"/>
+<path d="M0.0,6.0 L21.4,8.8 L42.9,22.0 L64.3,28.9 L85.7,30.4 L107.1,43.9 L128.6,68.0 L150.0,38.3 L171.4,41.6 L192.9,43.2 L214.3,32.8 L235.7,28.5 L257.1,23.1 L278.6,23.4 L300.0,22.9" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="22.9" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">7405.98</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">纳斯达克</span><span class="mc-chg up">▲ 0.34%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="go13p55o" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,11.2 L42.9,25.3 L64.3,29.4 L85.7,27.1 L107.1,39.5 L128.6,68.0 L150.0,34.8 L171.4,42.8 L192.9,46.2 L214.3,33.9 L235.7,26.0 L257.1,18.8 L278.6,21.3 L300.0,19.4 L300,74 L0,74 Z" fill="url(#go13p55o)"/>
+<path d="M0.0,6.0 L21.4,11.2 L42.9,25.3 L64.3,29.4 L85.7,27.1 L107.1,39.5 L128.6,68.0 L150.0,34.8 L171.4,42.8 L192.9,46.2 L214.3,33.9 L235.7,26.0 L257.1,18.8 L278.6,21.3 L300.0,19.4" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="19.4" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">24773.02</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">日经225</span><span class="mc-chg up">▲ 1.61%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g7mtltsf" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,23.3 L42.9,32.9 L64.3,30.7 L85.7,27.4 L107.1,65.8 L128.6,68.0 L150.0,39.2 L171.4,66.2 L192.9,62.8 L214.3,38.5 L235.7,24.1 L257.1,28.5 L278.6,25.9 L300.0,14.1 L300,74 L0,74 Z" fill="url(#g7mtltsf)"/>
+<path d="M0.0,6.0 L21.4,23.3 L42.9,32.9 L64.3,30.7 L85.7,27.4 L107.1,65.8 L128.6,68.0 L150.0,39.2 L171.4,66.2 L192.9,62.8 L214.3,38.5 L235.7,24.1 L257.1,28.5 L278.6,25.9 L300.0,14.1" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="14.1" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">61609.68</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">韩国KOSPI</span><span class="mc-chg up">▲ 3.17%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="grm7sxzr" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#cf3b34" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#cf3b34" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,22.0 L21.4,32.7 L42.9,45.9 L64.3,36.5 L85.7,33.0 L107.1,51.2 L128.6,64.0 L150.0,44.5 L171.4,68.0 L192.9,63.9 L214.3,50.7 L235.7,26.7 L257.1,20.7 L278.6,19.7 L300.0,6.0 L300,74 L0,74 Z" fill="url(#grm7sxzr)"/>
+<path d="M0.0,22.0 L21.4,32.7 L42.9,45.9 L64.3,36.5 L85.7,33.0 L107.1,51.2 L128.6,64.0 L150.0,44.5 L171.4,68.0 L192.9,63.9 L214.3,50.7 L235.7,26.7 L257.1,20.7 L278.6,19.7 L300.0,6.0" fill="none" stroke="#cf3b34" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="6.0" r="2.2" fill="#cf3b34"/>
+</svg></div><div class="mc-value num">5518.27</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">德国DAX</span><span class="mc-chg up">▲ 0.05%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g2nmwrq0" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,15.3 L42.9,15.9 L64.3,37.6 L85.7,46.9 L107.1,64.9 L128.6,66.5 L150.0,61.8 L171.4,68.0 L192.9,62.1 L214.3,56.5 L235.7,54.7 L257.1,59.0 L278.6,59.3 L300.0,55.0 L300,74 L0,74 Z" fill="url(#g2nmwrq0)"/>
+<path d="M0.0,6.0 L21.4,15.3 L42.9,15.9 L64.3,37.6 L85.7,46.9 L107.1,64.9 L128.6,66.5 L150.0,61.8 L171.4,68.0 L192.9,62.1 L214.3,56.5 L235.7,54.7 L257.1,59.0 L278.6,59.3 L300.0,55.0" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="55.0" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">25814.28</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">法国CAC40</span><span class="mc-chg up">▲ 0.18%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gld2dezw" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,15.5 L42.9,26.1 L64.3,42.0 L85.7,47.3 L107.1,68.0 L128.6,66.4 L150.0,63.8 L171.4,66.4 L192.9,55.3 L214.3,44.2 L235.7,43.1 L257.1,50.5 L278.6,49.5 L300.0,37.8 L300,74 L0,74 Z" fill="url(#gld2dezw)"/>
+<path d="M0.0,6.0 L21.4,15.5 L42.9,26.1 L64.3,42.0 L85.7,47.3 L107.1,68.0 L128.6,66.4 L150.0,63.8 L171.4,66.4 L192.9,55.3 L214.3,44.2 L235.7,43.1 L257.1,50.5 L278.6,49.5 L300.0,37.8" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="37.8" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">8373.76</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">英国富时100</span><span class="mc-chg up">▲ 0.02%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gg8ajvbx" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,8.9 L21.4,10.0 L42.9,6.0 L64.3,13.5 L85.7,25.8 L107.1,42.1 L128.6,54.2 L150.0,68.0 L171.4,53.0 L192.9,46.3 L214.3,41.5 L235.7,27.7 L257.1,31.5 L278.6,29.2 L300.0,15.2 L300,74 L0,74 Z" fill="url(#gg8ajvbx)"/>
+<path d="M0.0,8.9 L21.4,10.0 L42.9,6.0 L64.3,13.5 L85.7,25.8 L107.1,42.1 L128.6,54.2 L150.0,68.0 L171.4,53.0 L192.9,46.3 L214.3,41.5 L235.7,27.7 L257.1,31.5 L278.6,29.2 L300.0,15.2" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="15.2" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">10926.52</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">现货黄金</span><span class="mc-chg up">▲ 1.99%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gwcvdxf2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,10.3 L42.9,11.5 L64.3,33.9 L85.7,51.8 L107.1,68.0 L128.6,49.9 L150.0,64.2 L171.4,58.3 L192.9,62.3 L214.3,46.5 L235.7,51.5 L257.1,55.1 L278.6,45.4 L300.0,32.3 L300,74 L0,74 Z" fill="url(#gwcvdxf2)"/>
+<path d="M0.0,6.0 L21.4,10.3 L42.9,11.5 L64.3,33.9 L85.7,51.8 L107.1,68.0 L128.6,49.9 L150.0,64.2 L171.4,58.3 L192.9,62.3 L214.3,46.5 L235.7,51.5 L257.1,55.1 L278.6,45.4 L300.0,32.3" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="32.3" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">3733.27 美元/盎司</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">上海金Au99.99</span><span class="mc-chg up">▲ 2.05%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gib5livq" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,14.1 L42.9,10.5 L64.3,25.5 L85.7,33.0 L107.1,59.1 L128.6,50.1 L150.0,50.5 L171.4,68.0 L192.9,60.0 L214.3,46.5 L235.7,46.4 L257.1,48.9 L278.6,53.9 L300.0,41.9 L300,74 L0,74 Z" fill="url(#gib5livq)"/>
+<path d="M0.0,6.0 L21.4,14.1 L42.9,10.5 L64.3,25.5 L85.7,33.0 L107.1,59.1 L128.6,50.1 L150.0,50.5 L171.4,68.0 L192.9,60.0 L214.3,46.5 L235.7,46.4 L257.1,48.9 L278.6,53.9 L300.0,41.9" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="41.9" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">749.90 元/克</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">WTI原油</span><span class="mc-chg down">▼ 3.05%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g5fbbcjs" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,33.6 L42.9,38.5 L64.3,56.5 L85.7,47.2 L107.1,44.0 L128.6,68.0 L150.0,57.8 L171.4,40.1 L192.9,34.7 L214.3,46.0 L235.7,51.8 L257.1,24.6 L278.6,16.7 L300.0,38.6 L300,74 L0,74 Z" fill="url(#g5fbbcjs)"/>
+<path d="M0.0,6.0 L21.4,33.6 L42.9,38.5 L64.3,56.5 L85.7,47.2 L107.1,44.0 L128.6,68.0 L150.0,57.8 L171.4,40.1 L192.9,34.7 L214.3,46.0 L235.7,51.8 L257.1,24.6 L278.6,16.7 L300.0,38.6" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="38.6" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">84.34 美元/桶</div></div><div class="mkt-card"><div class="mc-top"><span class="mc-name">布伦特原油</span><span class="mc-chg down">▼ 2.53%</span></div><div class="mc-spark"><svg viewBox="0 0 300 74" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gdhy5irq" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L21.4,35.4 L42.9,24.5 L64.3,37.4 L85.7,30.0 L107.1,30.6 L128.6,68.0 L150.0,57.3 L171.4,42.1 L192.9,35.7 L214.3,41.9 L235.7,42.7 L257.1,15.9 L278.6,9.4 L300.0,28.1 L300,74 L0,74 Z" fill="url(#gdhy5irq)"/>
+<path d="M0.0,6.0 L21.4,35.4 L42.9,24.5 L64.3,37.4 L85.7,30.0 L107.1,30.6 L128.6,68.0 L150.0,57.3 L171.4,42.1 L192.9,35.7 L214.3,41.9 L235.7,42.7 L257.1,15.9 L278.6,9.4 L300.0,28.1" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="300.0" cy="28.1" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="mc-value num">92.92 美元/桶</div></div></div><div class="note">首饰黄金：首饰金均价 1092.5 元/克；足金回收价 780 元/克（金投网，仅供参考）</div></div>
+</section>
+<section id="s5">
+  <div class="sec-head">
+    <span class="ghost">05</span>
+    <span class="sec-no">05</span>
+    <h2>科技资讯 · 六分类</h2>
+    
+  </div>
+  <div class="card"><ol class="news tech-list"><li><h3><span class="cat cat-green">新能源汽车</span>Lucid Gravity 单次充电跑 1002.98 公里刷新吉尼斯纪录</h3><span class="src">IT之家，12-03 15:40</span></li><li><h3>纯电SUV实测续航破千公里，创量产电动车新纪录。</h3></li><li><h3><span class="cat cat-blue">手机数码</span>小米 AI 眼镜 Pro 外观曝光，新增眼动识别</h3><span class="src">IT之家，12-03 13:45</span></li><li><h3>有望12月10日发布，主打轻量AI交互。</h3></li><li><h3><span class="cat cat-purple">人工智能</span>DeepSeek 发布开源 AI 风险管控文件</h3><span class="src">IT之家，12-03 13:47</span></li><li><h3>设三道“防线”，或为未来更强模型设开源门槛。</h3></li><li><h3><span class="cat cat-orange">无人机</span>暂无</h3></li><li><h3><span class="cat cat-teal">机器人</span>暂无</h3></li><li><h3><span class="cat cat-red">芯片</span>英特尔发布 Arc Pro B65 Super 工作站显卡</h3><span class="src">IT之家，12-03 15:56</span></li><li><h3>32GB显存、最高2.75GHz，面向专业图形与AI工作站。</h3></li></ol></div>
+</section>
+<section id="s6">
+  <div class="sec-head">
+    <span class="ghost">06</span>
+    <span class="sec-no">06</span>
+    <h2>加密货币行情<span class="sec-meta">走势 近 15 个交易日</span></h2>
+    
+  </div>
+  <div class="card data-card"><div class="coin-grid"><div class="coin"><div class="coin-name">比特币 BTC</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g81im8ug" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,15.8 L25.7,11.7 L38.6,8.3 L51.4,8.3 L64.3,13.0 L77.1,11.0 L90.0,10.6 L102.9,12.7 L115.7,14.5 L128.6,12.4 L141.4,13.7 L154.3,13.4 L167.1,15.9 L180.0,32.0 L180,38 L0,38 Z" fill="url(#g81im8ug)"/>
+<path d="M0.0,6.0 L12.9,15.8 L25.7,11.7 L38.6,8.3 L51.4,8.3 L64.3,13.0 L77.1,11.0 L90.0,10.6 L102.9,12.7 L115.7,14.5 L128.6,12.4 L141.4,13.7 L154.3,13.4 L167.1,15.9 L180.0,32.0" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="32.0" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$53,970.74</div><div class="chg-inline down">▼ 8.95%</div></div><div class="coin"><div class="coin-name">以太坊 ETH</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gy3ieejm" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,32.0 L25.7,19.9 L38.6,12.4 L51.4,15.0 L64.3,21.0 L77.1,18.5 L90.0,19.1 L102.9,24.4 L115.7,27.3 L128.6,25.6 L141.4,23.8 L154.3,24.2 L167.1,27.3 L180.0,28.2 L180,38 L0,38 Z" fill="url(#gy3ieejm)"/>
+<path d="M0.0,6.0 L12.9,32.0 L25.7,19.9 L38.6,12.4 L51.4,15.0 L64.3,21.0 L77.1,18.5 L90.0,19.1 L102.9,24.4 L115.7,27.3 L128.6,25.6 L141.4,23.8 L154.3,24.2 L167.1,27.3 L180.0,28.2" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="28.2" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$1,642.96</div><div class="chg-inline down">▼ 1.02%</div></div><div class="coin"><div class="coin-name">Solana SOL</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gbndzco3" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,32.0 L25.7,23.3 L38.6,20.7 L51.4,12.8 L64.3,27.1 L77.1,22.3 L90.0,18.9 L102.9,15.1 L115.7,22.0 L128.6,16.7 L141.4,9.5 L154.3,10.0 L167.1,21.8 L180.0,23.3 L180,38 L0,38 Z" fill="url(#gbndzco3)"/>
+<path d="M0.0,6.0 L12.9,32.0 L25.7,23.3 L38.6,20.7 L51.4,12.8 L64.3,27.1 L77.1,22.3 L90.0,18.9 L102.9,15.1 L115.7,22.0 L128.6,16.7 L141.4,9.5 L154.3,10.0 L167.1,21.8 L180.0,23.3" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="23.3" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$70.30</div><div class="chg-inline down">▼ 1.51%</div></div><div class="coin"><div class="coin-name">BNB</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gt4566se" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,25.0 L25.7,21.2 L38.6,15.9 L51.4,17.4 L64.3,21.2 L77.1,18.6 L90.0,18.5 L102.9,18.3 L115.7,19.5 L128.6,18.1 L141.4,18.3 L154.3,12.9 L167.1,16.2 L180.0,32.0 L180,38 L0,38 Z" fill="url(#gt4566se)"/>
+<path d="M0.0,6.0 L12.9,25.0 L25.7,21.2 L38.6,15.9 L51.4,17.4 L64.3,21.2 L77.1,18.6 L90.0,18.5 L102.9,18.3 L115.7,19.5 L128.6,18.1 L141.4,18.3 L154.3,12.9 L167.1,16.2 L180.0,32.0" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="32.0" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$526.23</div><div class="chg-inline down">▼ 6.31%</div></div><div class="coin"><div class="coin-name">瑞波 XRP</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g5hm3lqi" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,20.7 L25.7,14.3 L38.6,15.3 L51.4,11.8 L64.3,16.4 L77.1,12.6 L90.0,10.9 L102.9,9.4 L115.7,12.0 L128.6,12.2 L141.4,11.1 L154.3,9.8 L167.1,15.8 L180.0,32.0 L180,38 L0,38 Z" fill="url(#g5hm3lqi)"/>
+<path d="M0.0,6.0 L12.9,20.7 L25.7,14.3 L38.6,15.3 L51.4,11.8 L64.3,16.4 L77.1,12.6 L90.0,10.9 L102.9,9.4 L115.7,12.0 L128.6,12.2 L141.4,11.1 L154.3,9.8 L167.1,15.8 L180.0,32.0" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="32.0" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$0.8721</div><div class="chg-inline down">▼ 6.53%</div></div><div class="coin"><div class="coin-name">狗狗币 DOGE</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gn4i8cw0" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,11.8 L12.9,32.0 L25.7,27.2 L38.6,26.8 L51.4,21.4 L64.3,27.1 L77.1,23.3 L90.0,21.0 L102.9,14.3 L115.7,19.5 L128.6,15.6 L141.4,6.0 L154.3,9.2 L167.1,14.2 L180.0,16.5 L180,38 L0,38 Z" fill="url(#gn4i8cw0)"/>
+<path d="M0.0,11.8 L12.9,32.0 L25.7,27.2 L38.6,26.8 L51.4,21.4 L64.3,27.1 L77.1,23.3 L90.0,21.0 L102.9,14.3 L115.7,19.5 L128.6,15.6 L141.4,6.0 L154.3,9.2 L167.1,14.2 L180.0,16.5" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="16.5" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$0.0573</div><div class="chg-inline down">▼ 1.60%</div></div><div class="coin"><div class="coin-name">柴犬币 SHIB</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gj84vx93" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,27.8 L25.7,22.6 L38.6,24.7 L51.4,20.6 L64.3,32.0 L77.1,25.8 L90.0,22.6 L102.9,16.4 L115.7,28.9 L128.6,25.8 L141.4,14.3 L154.3,22.6 L167.1,24.7 L180.0,29.9 L180,38 L0,38 Z" fill="url(#gj84vx93)"/>
+<path d="M0.0,6.0 L12.9,27.8 L25.7,22.6 L38.6,24.7 L51.4,20.6 L64.3,32.0 L77.1,25.8 L90.0,22.6 L102.9,16.4 L115.7,28.9 L128.6,25.8 L141.4,14.3 L154.3,22.6 L167.1,24.7 L180.0,29.9" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="29.9" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$0.00000356</div><div class="chg-inline down">▼ 2.20%</div></div><div class="coin"><div class="coin-name">特朗普币 TRUMP</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gpuduw2z" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,15.8 L25.7,12.8 L38.6,13.0 L51.4,13.3 L64.3,18.3 L77.1,12.7 L90.0,15.4 L102.9,14.1 L115.7,27.3 L128.6,32.0 L141.4,28.1 L154.3,19.8 L167.1,25.0 L180.0,18.4 L180,38 L0,38 Z" fill="url(#gpuduw2z)"/>
+<path d="M0.0,6.0 L12.9,15.8 L25.7,12.8 L38.6,13.0 L51.4,13.3 L64.3,18.3 L77.1,12.7 L90.0,15.4 L102.9,14.1 L115.7,27.3 L128.6,32.0 L141.4,28.1 L154.3,19.8 L167.1,25.0 L180.0,18.4" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="18.4" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$0.8370</div><div class="chg-inline up">▲ 7.45%</div></div><div class="coin"><div class="coin-name">艾达 ADA</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gykl4t1a" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,32.0 L25.7,28.2 L38.6,27.0 L51.4,15.7 L64.3,27.6 L77.1,23.7 L90.0,15.7 L102.9,16.0 L115.7,24.3 L128.6,28.5 L141.4,19.6 L154.3,16.3 L167.1,29.9 L180.0,32.0 L180,38 L0,38 Z" fill="url(#gykl4t1a)"/>
+<path d="M0.0,6.0 L12.9,32.0 L25.7,28.2 L38.6,27.0 L51.4,15.7 L64.3,27.6 L77.1,23.7 L90.0,15.7 L102.9,16.0 L115.7,24.3 L128.6,28.5 L141.4,19.6 L154.3,16.3 L167.1,29.9 L180.0,32.0" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="32.0" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$0.1431</div><div class="chg-inline down">▼ 1.51%</div></div><div class="coin"><div class="coin-name">雪崩 AVAX</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gmspd803" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,24.9 L25.7,22.3 L38.6,18.1 L51.4,14.0 L64.3,22.6 L77.1,20.4 L90.0,21.9 L102.9,21.1 L115.7,26.9 L128.6,30.0 L141.4,22.3 L154.3,25.5 L167.1,30.6 L180.0,32.0 L180,38 L0,38 Z" fill="url(#gmspd803)"/>
+<path d="M0.0,6.0 L12.9,24.9 L25.7,22.3 L38.6,18.1 L51.4,14.0 L64.3,22.6 L77.1,20.4 L90.0,21.9 L102.9,21.1 L115.7,26.9 L128.6,30.0 L141.4,22.3 L154.3,25.5 L167.1,30.6 L180.0,32.0" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="32.0" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$6.34</div><div class="chg-inline down">▼ 1.71%</div></div><div class="coin"><div class="coin-name">Chainlink LINK</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="g73iqzc1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,17.6 L12.9,32.0 L25.7,29.9 L38.6,23.3 L51.4,17.3 L64.3,22.4 L77.1,16.0 L90.0,9.0 L102.9,6.0 L115.7,16.3 L128.6,12.9 L141.4,11.1 L154.3,20.6 L167.1,22.4 L180.0,26.1 L180,38 L0,38 Z" fill="url(#g73iqzc1)"/>
+<path d="M0.0,17.6 L12.9,32.0 L25.7,29.9 L38.6,23.3 L51.4,17.3 L64.3,22.4 L77.1,16.0 L90.0,9.0 L102.9,6.0 L115.7,16.3 L128.6,12.9 L141.4,11.1 L154.3,20.6 L167.1,22.4 L180.0,26.1" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="26.1" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$8.73</div><div class="chg-inline down">▼ 2.16%</div></div><div class="coin"><div class="coin-name">波场 TRX</div><div class="coin-spark"><svg viewBox="0 0 180 38" preserveAspectRatio="none" class="spark" aria-hidden="true">
+<defs><linearGradient id="gcr1n5pe" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1c8a5a" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#1c8a5a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0.0,6.0 L12.9,14.1 L25.7,10.9 L38.6,10.6 L51.4,6.3 L64.3,8.1 L77.1,12.2 L90.0,12.2 L102.9,15.4 L115.7,16.6 L128.6,17.9 L141.4,23.2 L154.3,27.7 L167.1,24.8 L180.0,32.0 L180,38 L0,38 Z" fill="url(#gcr1n5pe)"/>
+<path d="M0.0,6.0 L12.9,14.1 L25.7,10.9 L38.6,10.6 L51.4,6.3 L64.3,8.1 L77.1,12.2 L90.0,12.2 L102.9,15.4 L115.7,16.6 L128.6,17.9 L141.4,23.2 L154.3,27.7 L167.1,24.8 L180.0,32.0" fill="none" stroke="#1c8a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="180.0" cy="32.0" r="2.2" fill="#1c8a5a"/>
+</svg></div><div class="coin-price num">$0.2839</div><div class="chg-inline down">▼ 2.64%</div></div></div></div>
+</section>
+<section id="s7">
+  <div class="sec-head">
+    <span class="ghost">07</span>
+    <span class="sec-no">07</span>
+    <h2>加密资讯</h2>
+    <span class="sec-count">3 条</span>
+  </div>
+  <div class="card"><ol class="news"><li><h3>比特币跌破55000美元，日内跌6.89%（新浪区块链，12-03）避险资金加速撤离，全网杠杆多头承压。</h3></li><li><h3>Anthropic密码学论文引发震荡，马斯克称“你的比特币暂时安全”（新浪财经区块链，12-03）市场担忧AI攻破现有加密体系。</h3></li><li><h3>过去12小时全网合约爆仓16.53亿美元（CoinGlass／百度热搜，12-03）其中多单爆仓15.31亿美元，空单1.22亿美元。</h3></li></ol></div>
+</section>
+  <footer>由阿贵自动生成 · 2026年12月4日 星期五<span class="sep">|</span><a href="./">返回今日</a><span class="sep">|</span>数据来源见各条目标注</footer>
+</div>
+<button class="top" id="tp" aria-label="回到顶部">↑</button>
+<script>
+(function(){
+  var pg=document.getElementById('pg'),tp=document.getElementById('tp');
+  function onScroll(){
+    var h=document.documentElement,s=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);
+    pg.style.width=(s*100)+'%';
+    tp.classList.toggle('on',h.scrollTop>620);
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  tp.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+  var links=[].slice.call(document.querySelectorAll('.toc a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});
+        }
+      });
+    },{rootMargin:'-42% 0px -52% 0px'});
+    links.forEach(function(a){var t=document.querySelector(a.getAttribute('href')); if(t) io.observe(t);});
+  }
+
+  // 刷新
+  function doRefresh(){location.replace(location.pathname+'?r='+Date.now());}
+  var rf=document.getElementById('rf');
+  if(rf) rf.addEventListener('click',doRefresh);
+
+  // 下拉刷新(触屏)
+  var ptr=document.createElement('div');
+  ptr.className='ptr';
+  ptr.innerHTML='<div class="ptr-in"><span class="ptr-spin"></span><span id="ptr-txt">下拉刷新</span></div>';
+  document.body.appendChild(ptr);
+  var ptrTxt=document.getElementById('ptr-txt'), ptrIn=ptr.querySelector('.ptr-in');
+  var startY=0, pulling=false, dist=0, TH=62;
+
+  function ptrReset(){
+    ptr.style.height='0px'; ptr.style.opacity='0';
+    ptrIn.style.transform='translateY(-120%)'; ptr.classList.remove('loading');
+  }
+  ptrReset();
+
+  addEventListener('touchstart',function(e){
+    if(window.scrollY<=0 && e.touches.length===1){ startY=e.touches[0].clientY; pulling=true; dist=0; }
+  },{passive:true});
+
+  addEventListener('touchmove',function(e){
+    if(!pulling) return;
+    var dy=e.touches[0].clientY-startY;
+    if(dy>0 && window.scrollY<=0){
+      dist=Math.min(92, dy*0.5);
+      ptr.style.height=dist+'px';
+      ptr.style.opacity=Math.min(1,dist/46);
+      ptrIn.style.transform='translateY(0)';
+      ptrTxt.textContent = dist>=TH ? '松开刷新' : '下拉刷新';
+    } else if(dy<=0){ pulling=false; ptrReset(); dist=0; }
+  },{passive:true});
+
+  addEventListener('touchend',function(){
+    if(!pulling) return;
+    pulling=false;
+    if(dist>=TH){
+      ptr.classList.add('loading');
+      ptrTxt.textContent='正在刷新…';
+      ptr.style.height='52px';
+      setTimeout(doRefresh,180);
+    } else { ptrReset(); }
+    dist=0;
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
